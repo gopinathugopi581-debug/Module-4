@@ -12,46 +12,69 @@ To write a Python program that counts the number of lines in a text file `story.
 4. After processing all lines, print the `count` value, which represents the number of lines that do not start with `'T'`.
 
 ## 🧾 Program
-list1 = [10, 20, 30, 40, 50]
+count = 0
 
-try:
-    print(list1[5])
+file = open("story.txt", "r")
 
-except IndexError:
-    print("You're out of list range")
+for line in file:
+    if not line.startswith('T'):
+        count += 1
+
+file.close()
+
+print("Number of lines:", count)
 
 ## Output
 ```
-You're out of list range
+The sun is bright.
+Hello world.
+This is Python.
+Welcome to Python.
+Today is Monday.
 ```
 ## Result
-## Program: Exception Handling in Python – Avoiding Index Errors
+## Program: File Handling in Python – Count Lines Not Starting with 'T'
 
 ### Aim
-To write a Python program to handle an `IndexError` when accessing an element beyond the available range of a list.
+To write a Python program to count the number of lines in a text file `story.txt` that do not start with the alphabet `'T'`.
 
 ### Algorithm
-1. Define a list named `list1` with integer elements.
-2. Use a `try` block to access an invalid index.
-3. Use an `except` block to catch the `IndexError`.
-4. Print the custom error message.
-5. Display the result.
+1. Open the file `story.txt` in read mode.
+2. Initialize the counter `count = 0`.
+3. Read each line using a `for` loop.
+4. Check whether the line starts with `'T'`.
+5. If it does not start with `'T'`, increment the counter.
+6. Print the total count.
 
 ### Program
 ```python
-list1 = [10, 20, 30, 40, 50]
+count = 0
 
-try:
-    print(list1[5])
+file = open("story.txt", "r")
 
-except IndexError:
-    print("You're out of list range")
+for line in file:
+    if not line.startswith('T'):
+        count += 1
+
+file.close()
+
+print("Number of lines:", count)
 ```
 
 ### Output
+
+Assume `story.txt` contains:
 ```text
-You're out of list range
+The sun is bright.
+Hello world.
+This is Python.
+Welcome to Python.
+Today is Monday.
+```
+
+```text
+Number of lines: 2
 ```
 
 ### Result
-Thus, the Python program to handle an `IndexError` using try-except statements was executed successfully.
+Thus, the Python program to count the number of lines that do not start with the alphabet `'T'` in a text file was executed successfully.
