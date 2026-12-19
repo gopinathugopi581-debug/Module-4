@@ -12,8 +12,46 @@ To write a Python program that counts the number of lines in a text file `story.
 4. After processing all lines, print the `count` value, which represents the number of lines that do not start with `'T'`.
 
 ## 🧾 Program
-Add code here
+list1 = [10, 20, 30, 40, 50]
+
+try:
+    print(list1[5])
+
+except IndexError:
+    print("You're out of list range")
 
 ## Output
-
+```
+You're out of list range
+```
 ## Result
+## Program: Exception Handling in Python – Avoiding Index Errors
+
+### Aim
+To write a Python program to handle an `IndexError` when accessing an element beyond the available range of a list.
+
+### Algorithm
+1. Define a list named `list1` with integer elements.
+2. Use a `try` block to access an invalid index.
+3. Use an `except` block to catch the `IndexError`.
+4. Print the custom error message.
+5. Display the result.
+
+### Program
+```python
+list1 = [10, 20, 30, 40, 50]
+
+try:
+    print(list1[5])
+
+except IndexError:
+    print("You're out of list range")
+```
+
+### Output
+```text
+You're out of list range
+```
+
+### Result
+Thus, the Python program to handle an `IndexError` using try-except statements was executed successfully.
